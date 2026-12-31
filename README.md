@@ -54,6 +54,14 @@ A recorded run completed 5,000 steps with training loss **0.8544** and validatio
 
 The script currently generates a sample after training. It does not save checkpoints or automatically restore the best validation-loss checkpoint.
 
+## Trained Checkpoint
+
+The repository includes `minigpt-best.pt`, containing the model
+weights from the training run with the lowest validation loss.
+
+The checkpoint also stores the tokenizer mappings, model
+configuration, training step, and validation loss.
+
 ## Getting started
 
 This repository includes a `uv.lock` file. Install the environment with [uv](https://docs.astral.sh/uv/):
