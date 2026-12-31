@@ -7,6 +7,5 @@ __pycache__/
 # Training outputs and checkpoints
 checkpoints/
 outputs/
-*.pt
 *.pth
 *.ckpt
