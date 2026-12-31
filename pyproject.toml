@@ -1,7 +1,7 @@
 [project]
 name = "nanogpt"
 version = "0.1.0"
-description = "Add your description here"
+description = "Educational character-level Bigram and small GPT implementations in PyTorch, trained on Tiny Shakespeare."
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
