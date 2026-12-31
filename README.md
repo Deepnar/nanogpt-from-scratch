@@ -77,6 +77,10 @@ uv run jupyter lab gpt_dev.ipynb
 
 The scripts look for `input.txt` relative to the current working directory, so run them from the repository root. PyTorch uses CUDA when available in the scripts; otherwise, it falls back to CPU.
 
+## Dataset
+
+The examples use the Tiny Shakespeare character-level corpus. The source file is available in [Karpathy's char-rnn repository](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt).
+
 ## Scope and next steps
 
 This is an educational project, not a general-purpose chatbot or a reproduction of the full GPT-2 training run. The current tokenizer is character-level and the corpus is Tiny Shakespeare. The MiniGPT run is intentionally small enough to study on a single consumer GPU.
@@ -85,7 +89,7 @@ Natural next steps are to add checkpoint saving and best-checkpoint selection, e
 
 ## Reference
 
-- Andrej Karpathy — [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1Y)
+- Andrej Karpathy — [Let's build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1YI)
 - [Andrej Karpathy's GitHub](https://github.com/karpathy)
 
 This repository contains independent code written while following the lecture; it is not the official nanoGPT repository.
