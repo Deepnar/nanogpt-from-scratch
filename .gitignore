@@ -1,5 +1,12 @@
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
 .ipynb_checkpoints/
 .env
+
+# Training outputs and checkpoints
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
