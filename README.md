@@ -89,6 +89,8 @@ The scripts expect `input.txt` in the current working directory, so run them fro
 
 The models use the Tiny Shakespeare character-level corpus. The source file is available in [Karpathy's char-rnn repository](https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt).
 
+The MIT license in this repository applies to its original code; it does not change the terms or status of the source corpus.
+
 ## Scope
 
 This repository currently covers character-level language modelling: a Bigram baseline and a small GPT trained on Tiny Shakespeare. It is not a general-purpose chatbot or a reproduction of the full GPT-2 training run. The next planned steps are a BPE tokenizer implementation and a separate GPT-2 124M reproduction.
@@ -99,3 +101,7 @@ This repository currently covers character-level language modelling: a Bigram ba
 - [Andrej Karpathy's GitHub](https://github.com/karpathy)
 
 The code here is an independent implementation developed while following the lecture; it is not the official nanoGPT repository.
+
+## License
+
+The original code in this repository is released under the [MIT License](LICENSE). The Tiny Shakespeare corpus remains attributed to its source repository and is not relicensed by this project.
